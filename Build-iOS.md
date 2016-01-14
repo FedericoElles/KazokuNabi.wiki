@@ -1,5 +1,7 @@
 # Building the iOS client:
 
+Open Chrome window with mobile emulation and iPhone User Agent
+
 ## Open local build:
 
     http://d.app.localhost:5000/?flag=standalone&force=true
